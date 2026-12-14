@@ -7,5 +7,6 @@
   "card_desc": "Airweave: the open-source context retrieval layer for AI agents. Syncs Notion, Slack, GitHub, Drive and 50+ more apps into Vespa hybrid search, with Temporal workers and a password-protected gateway.",
   "deploy_marker": "nomideusz/airweave-railway",
   "id": "10b67522-5816-458e-b8a4-8398dd8c0bab",
-  "published": true
+  "published": true,
+  "unpublished": "2026-12-14 (upstream archived 2026-08-29; owner's call)"
 }
